@@ -31,7 +31,7 @@ We cannot see any of it. If your phone backs up apps to your Google or iCloud ac
 
 Grace is a computer program, not a real person, pastor, or counselor. Her replies are written by AI from Anthropic, PBC. To write each reply, the app sends Anthropic your new message and your chat so far. It does not send your name, your journals, or your saved verses. Because the app connects to Anthropic directly, Anthropic also sees your phone's internet address (IP address), as any website you visit would.
 
-Anthropic uses what it receives to write the reply. Under its terms with us, it does not use it to train its AI. It deletes it from its systems within 30 days, unless it needs to keep it longer to look into misuse or to follow the law. Anthropic's privacy policy is at https://www.anthropic.com/legal/privacy.
+Anthropic uses what it receives to write the reply. Under its terms with us, it does not use it to train its AI. It deletes it from its systems within 30 days, unless it needs to keep it longer to look into misuse or to follow the law. Anthropic's privacy policy is at <https://www.anthropic.com/legal/privacy>.
 
 Before a message is sent, the app checks it on your phone for words about suicide or self-harm. If it finds them, it shows you crisis resources, such as the 988 Suicide and Crisis Lifeline. That check happens on your phone, and the message is still sent to Anthropic for Grace's reply.
 
@@ -39,13 +39,13 @@ Your messages may say things about your faith, your health, or your family. Plea
 
 ## The Supporter Subscription
 
-Endless Grace is free. You can choose a monthly subscription, Endless Grace Supporter, which adds a supporter badge and does not change the app's features. Apple or Google takes the payment, and we never see your card or bank details. Each keeps its own record of your payment under its privacy policy, at https://www.apple.com/legal/privacy/ and https://policies.google.com/privacy.
+Endless Grace is free. You can choose a monthly subscription, Endless Grace Supporter, which adds a supporter badge and does not change the app's features. Apple or Google takes the payment, and we never see your card or bank details. Each keeps its own record of your payment under its privacy policy, at <https://www.apple.com/legal/privacy/> and <https://policies.google.com/privacy>.
 
-The app uses RevenueCat, Inc. to keep track of supporter status. When the app starts, it connects to RevenueCat with a random ID the app creates, along with your phone type and app version. If you subscribe, RevenueCat also receives your purchase and renewal record from Apple or Google. It never receives your name or anything you write. RevenueCat's privacy policy is at https://www.revenuecat.com/privacy.
+The app uses RevenueCat, Inc. to keep track of supporter status. When the app starts, it connects to RevenueCat with a random ID the app creates, along with your phone type and app version. If you subscribe, RevenueCat also receives your purchase and renewal record from Apple or Google. It never receives your name or anything you write. RevenueCat's privacy policy is at <https://www.revenuecat.com/privacy>.
 
 ## App Updates
 
-When Endless Grace starts, it asks Expo's update service whether a newer version of the app is ready. Expo is run by 650 Industries, Inc. The request includes a random install ID, your app version, and your phone type. It carries nothing you wrote. Expo's privacy policy is at https://expo.dev/privacy.
+When Endless Grace starts, it asks Expo's update service whether a newer version of the app is ready. Expo is run by 650 Industries, Inc. The request includes a random install ID, your app version, and your phone type. It carries nothing you wrote. Expo's privacy policy is at <https://expo.dev/privacy>.
 
 ## Who Receives Your Information
 
@@ -66,9 +66,9 @@ Anthropic, RevenueCat, and Expo work for us as service providers. Apple and Goog
 ## How to Delete Your Information
 
 - To start a fresh chat, open the Grace tab, tap the circular arrow at the top, and tap Start Fresh. This clears the chat from your phone.
-- To delete a journal or gratitude entry, open the More tab, tap the entry, then tap the trash can and Delete. To remove a saved verse, open the More tab and remove it there.
+- To delete a journal or gratitude entry, open the More tab, tap Journal or Gratitude, tap the entry, then tap the trash can and Delete. To remove a saved verse, open the More tab, tap Verses, and tap the heart next to the verse.
 - The prayer list has no delete button. Deleting the app removes it, along with everything else the app kept on your phone.
-- To have your subscription record deleted, email us your Google Play order number, which starts with GPA and is on your receipt. If you subscribed through the App Store, tell us the date you subscribed instead. We will find the record and delete it. If you are still subscribed, please cancel in your store account first.
+- To have your subscription record deleted, email us your Google Play order number, which starts with GPA and is on your receipt. If you subscribed through the App Store, send us the Order ID from Apple's receipt email. We will find the record and delete it. If you are still subscribed, please cancel in your store account first.
 - We cannot pick out your messages at Anthropic, because the app sends them without your name or any account. Anthropic deletes them within 30 days.
 
 ## Children's Privacy
